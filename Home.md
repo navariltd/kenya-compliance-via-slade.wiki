@@ -32,42 +32,6 @@ For more details about eTims and Slade360:
 
 - #### [Customisations](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Customisations)
 
-For a more comprehensive guide and details on the integration, visit our [Complete Guide](https://github.com/navariltd/kenya-compliance-via-slade/wiki).
-
-## How to Install
-
-<a id="installation"></a>
-
-### Manual Installation/Self Hosting
-
-<a id="manual_installation"></a>
-
-To install the app, [Setup, Initialise, and run a Frappe Bench instance](https://frappeframework.com/docs/user/en/installation).
-
-Once the instance is up and running, add the application to the environment by running the command below in an active Bench terminal:
-
-`bench get-app https://github.com/navariltd/kenya-compliance-via-slade.git`
-
-followed by:
-
-`bench --site <your.site.name.here> install-app kenya_compliance_via_slade`
-
-To run tests, ensure Testing is enabled in the target site by executing:
-
-`bench --site <your.site.name.here> set-config allow_tests true`
-
-followed by
-
-`bench --site <your.site.name.here> run-tests --app kenya_compliance_via_slade`
-
-**NOTE**: Replace _<your.site.name.here>_ with the target site name.
-
-### FrappeCloud Installation
-
-<a id="frappecloud_installation"></a>
-
-Installing on [FrappeCloud](https://frappecloud.com/docs/introduction) can be achieved after setting up a Bench instance, and a site. The app can then be added using the _Add App_ button in the _App_ tab of the bench and referencing this repository by using the _Install from GitHub_ option if you are not able to search for the app.
-
 ### Important Note
 
 This integration goes through an approved third party. Please contact them for installation details at: [etims@savannahinformatics.com](mailto:etims@savannahinformatics.com).
