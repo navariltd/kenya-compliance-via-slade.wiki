@@ -8,4 +8,4 @@ This is a Single doctype with only two possible values: _Sandbox or Production_.
 
 **NOTE**: The option is applied globally to all users of the current ERPNext instance.
 
-![Current Environment Identifier](../images/current_environment_identifier.png)
+![Current Environment Identifier](images/current_environment_identifier.png)

@@ -4,19 +4,19 @@
 
 <a id="warehouse_customisations"></a>
 
-![Warehouse Doctype Customisations](../images/warehouses.png)
+![Warehouse Doctype Customisations](images/warehouses.png)
 
 <a id="operation_type"></a>
 
 ### Operation Type
 
-![Operation Type Doctype Customisations](../images/operation_type.png)
+![Operation Type Doctype Customisations](images/operation_type.png)
 
 ## **Process Overview**
 
 <a id="stock_submission"></a>
 
-![Stock Submission Screenshot](../images/stock_ledger.png)
+![Stock Submission Screenshot](images/stock_ledger.png)
 
 Stock-related transactions such as Stock Entries and Sales Invoices are tracked through **Stock Ledger Entries (SLE)** and submitted to **eTims** for compliance and reporting. This process is automated using a background job, with frequency and settings configurable in the **eTims Settings**.
 

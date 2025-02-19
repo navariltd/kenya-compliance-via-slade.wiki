@@ -3,7 +3,7 @@
 ### eTims Details Tab
 
 <a id="item_customisations"></a>
-![Item Doctype Customisations](../images/item_etims_tab.png)
+![Item Doctype Customisations](./images/item_etims_tab.png)
 
 The **eTims Details tab** will be present for each item during and after loading. The tab holds fields to various doctypes that allow one to classify each item according to the specifications provided by KRA.
 
@@ -22,8 +22,8 @@ The **eTims Details tab** will be present for each item during and after loading
 
 <a id="item_registration"></a>
 
-![Item Registration Screenshot](../images/item_registration.png)
-![Item Registration Screenshot](../images/item_list.png)
+![Item Registration Screenshot](./images/item_registration.png)
+![Item Registration Screenshot](./images/item_list.png)
 
 Items are submitted on update or creation if the relevant settings are enabled and all required fields are filled. Additionally, items can be sent using the _Register Item_ button under eTims actions.
 

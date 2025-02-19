@@ -6,7 +6,7 @@ Invoice Submission simplifies the process of submitting sales invoices, ensuring
 
 <a id="invoice_customozation"></a>
 
-![Invoice Customizations Screenshot](../images/sales_invoice_details.png)
+![Invoice Customizations Screenshot](images/sales_invoice_details.png)
 
 The **eTims Details** tab includes fields for additional details required to submit invoices and save the eTims response.
 
@@ -20,8 +20,8 @@ The **eTims Details** tab includes fields for additional details required to sub
 ### **Invoice Submission Process**
 
 <a id="invoice_submission"></a>
-![Invoice Screenshot](../images/send_invoice.png)
-![Invoice Screenshot](../images/bulk_submission.PNG)
+![Invoice Screenshot](images/send_invoice.png)
+![Invoice Screenshot](images/bulk_submission.PNG)
 Invoices are submitted through different mechanisms based on configuration:
 
 1. **Auto Submission**:

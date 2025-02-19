@@ -7,9 +7,9 @@ To set up the application, follow these steps:
 
 1. **Create the eTims Settings**:
 
-   Navigate to the eTims Settings doctype and create a new record with the necessary details. [Learn more](https://github.com/navariltd/kenya-compliance-via-slade/wiki/doctypes/Environment-Settings). **Fetch All Codes**:
+   Navigate to the eTims Settings doctype and create a new record with the necessary details. [Learn more](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Environment-Settings). **Fetch All Codes**:
 
-   In the eTims Settings doctype, click the _Get Codes_ button to fetch the latest codes from the eTims servers. [Learn more](https://github.com/navariltd/kenya-compliance-via-slade/wiki/doctypes/Environment-Settings)
+   In the eTims Settings doctype, click the _Get Codes_ button to fetch the latest codes from the eTims servers. [Learn more](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Environment-Settings)
 
 2. **Sync the Organisation Structures**:
 
@@ -25,7 +25,7 @@ To set up the application, follow these steps:
 
 5. **Classify and Register All Items**:
 
-   Navigate to the Item list view and classify each item according to the specifications provided by KRA and submit to eTims. [Learn more](https://github.com/navariltd/kenya-compliance-via-slade/wiki/features/Item-Registration)
+   Navigate to the Item list view and classify each item according to the specifications provided by KRA and submit to eTims. [Learn more](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Item-Registration)
 
 By following these steps, you will ensure that your application is properly set up and ready to communicate with the eTims servers.
 

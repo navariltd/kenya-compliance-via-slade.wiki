@@ -3,16 +3,16 @@
 ### eTims Details Tab
 
 <a id="customer_supplier_management"></a>
-![Customer and Supplier Registration Screenshot](../images/customer_details.png)
+![Customer and Supplier Registration Screenshot](images/customer_details.png)
 
 The **Tax tab** is available for each customer and supplier both during and after loading. This tab contains fields to track eTims registration. No additional data needs to be captured.
 
 ### Customer and Supplier Registration
 
 <a id="customer_supplier_registration"></a>
-![Customer and Supplier Doctype Customisations](../images/customer_management.png)
+![Customer and Supplier Doctype Customisations](images/customer_management.png)
 
-![Customer and Supplier List Screenshot](../images/customer_list.png)
+![Customer and Supplier List Screenshot](images/customer_list.png)
 
 Customers and suppliers are submitted on update or creation if the relevant settings are enabled. Additionally, they can be sent using the _Send Customer Details_ or _Send Supplier Details_ button under eTims actions.
 

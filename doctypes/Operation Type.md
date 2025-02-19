@@ -5,7 +5,7 @@ Defines different operation types and their associated workflows within the syst
 **Operation: Transaction Management**
 
 Defines and manages new transaction types within the system.
-![Current Environment Identifier](../images/operation_type.png)
+![Current Environment Identifier](images/operation_type.png)
 
 ### Fields:
 
