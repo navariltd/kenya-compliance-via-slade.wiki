@@ -36,4 +36,4 @@ For more details about eTims and Slade360:
 
 This integration goes through an approved third party. Please contact them for installation details at: [etims@savannahinformatics.com](mailto:etims@savannahinformatics.com).
 
-For support, contact us at: [solutions@navari.co.ke](mailto:solutions@navari.co.ke) or visit [Navari](https://navari.co.ke/).
+For support, contact us at: [support@navari.co.ke](mailto:support@navari.co.ke) or visit [Navari](https://navari.co.ke/).
