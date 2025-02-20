@@ -1,26 +1,21 @@
-# Kenya Compliance via Slade360
-
-<a id="more_details"></a>
+# Kenya Compliance via Slade 360 Advantage 🚀
 
 This application integrates **ERPNext** with **Kenya Revenue Authority's (KRA) eTIMS** through the **Virtual Sales Control Unit (VSCU)**, facilitating seamless tax compliance and data synchronization. With this integration, businesses can:
 
-- Automatically share sales and purchase transaction details with KRA.
-- Update inventory records and manage customer information efficiently.
-- Register items and synchronize product data with eTIMS servers.
+- 📊 Automatically share sales and purchase transaction details with KRA.
+- 📦 Update inventory records and manage customer information efficiently.
+- 🛒 Register items and synchronize product data with eTIMS servers.
 
-### Why Compliance via Slade360?
+## Why Compliance via Slade 360 Advantage? 🤔
 
-While awaiting full approval by KRA, this integration provides a robust compliance solution through **Slade360**, offering businesses an efficient pathway to meet Kenyan tax regulations.
+This integration leverages **Slade 360 Advantage**, a trusted third-party solution, to provide businesses with a seamless and robust compliance pathway for Kenyan tax regulations. With a highly reliable middleware to VSCU, it ensures efficiency and accuracy in tax compliance.
 
-For more details about eTims and Slade360:
+For more details about eTims and Slade 360 Advantage:
 
-<a id="etims_official_documentation"></a>
+- 📄 [VSCU Documentation](https://www.kra.go.ke/images/publications/VSCU_Specification_Document_v2.0.pdf)
+- 📘 [Slade 360 Advantage Documentation](https://developers.slade360.com/docs/getting-started)
 
-- [VSCU Documentation](https://www.kra.go.ke/images/publications/VSCU_Specification_Document_v2.0.pdf)
-
-- [Slade360 Documentation](https://developers.slade360.com/docs/getting-started)
-
-## Key Sections
+## Key Sections 📚
 
 - #### [Architectural Overview](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Architecture)
 
@@ -32,7 +27,9 @@ For more details about eTims and Slade360:
 
 - #### [Customisations](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Customisations)
 
-### Important Note
+- #### [Dashboard & Reports](https://github.com/navariltd/kenya-compliance-via-slade/wiki/Dashboard-and-Reports)
+
+### Important Note ⚠️
 
 This integration goes through an approved third party. Please contact them for installation details at: [etims@savannahinformatics.com](mailto:etims@savannahinformatics.com).
 

@@ -1,14 +1,14 @@
-# Architectural Overview
+# 🏛️ Architectural Overview
 
-## ERPNext Architecture
+## 🏗️ ERPNext Architecture
 
 ![ERPNext Architectural Overview](images/erpnext_instance_architecture.PNG)
 
-## ERPNext & eTims Communication
+## 🔄 ERPNext & eTims Communication
 
 ![Architectural Overview](images/architectural-overview.png)
 
-## Customer Journey to Tax Compliance
+## 🛤️ Customer Journey to Tax Compliance
 
 ![Customer Journey](images/slade-process.png)
 
